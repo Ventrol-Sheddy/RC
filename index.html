@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turbo Road Racing</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+<div class="game-container">
+
+    <header>
+        <h1>🏎️ Turbo Road</h1>
+
+        <div class="stats">
+            <div>
+                <span>Score</span>
+                <strong id="score">0</strong>
+            </div>
+
+            <div>
+                <span>Speed</span>
+                <strong id="speed">1</strong>
+            </div>
+
+            <div>
+                <span>Lives</span>
+                <strong id="lives">❤️❤️❤️</strong>
+            </div>
+        </div>
+    </header>
+
+    <main id="game">
+
+        <div class="road">
+
+            <div class="road-line line1"></div>
+            <div class="road-line line2"></div>
+            <div class="road-line line3"></div>
+
+            <div id="player" class="car player-car">
+                🚗
+            </div>
+
+        </div>
+
+        <div id="startScreen" class="screen">
+
+            <h2>🏁 TURBO ROAD</h2>
+
+            <p>
+                Dodge the traffic and survive as long as possible!
+            </p>
+
+            <button id="startButton">
+                START RACE
+            </button>
+
+        </div>
+
+        <div id="gameOverScreen" class="screen hidden">
+
+            <h2>🏁 RACE OVER</h2>
+
+            <p>Your Score</p>
+
+            <strong id="finalScore">0</strong>
+
+            <p>
+                Best Score:
+                <span id="bestScore">0</span>
+            </p>
+
+            <button id="restartButton">
+                RACE AGAIN
+            </button>
+
+        </div>
+
+        <div id="pauseScreen" class="screen hidden">
+
+            <h2>⏸️ PAUSED</h2>
+
+            <button id="resumeButton">
+                RESUME
+            </button>
+
+        </div>
+
+    </main>
+
+    <div class="controls">
+
+        <button id="leftButton">
+            ⬅️
+        </button>
+
+        <button id="pauseButton">
+            ⏸️
+        </button>
+
+        <button id="rightButton">
+            ➡️
+        </button>
+
+    </div>
+
+    <div class="instructions">
+
+        <p>
+            Computer: use <b>←</b> and <b>→</b>
+        </p>
+
+        <p>
+            Phone: use the buttons below
+        </p>
+
+    </div>
+
+</div>
+
+<script src="index.js"></script>
+
+</body>
+</html>
